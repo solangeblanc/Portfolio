@@ -4,16 +4,13 @@ import { PROJECTS, type Project, type ProjectCategory } from './data/projects';
 
 const EMAIL = 'solblanc47@gmail.com';
 
-const CATEGORY_LABELS: Record<ProjectCategory, string> = {
+const CATEGORY_LABELS: Partial<Record<ProjectCategory, string>> = {
   all: 'Todos',
-  web: 'Desarrollo web',
-  desktop: 'Aplicaciones',
-  mobile: 'Móvil',
-  'games-3d': 'Experiencias 3D',
-  'games-2d': 'Videojuegos 2D',
-  blender: 'Modelado 3D',
-  'fusion-360': 'Fusion 360',
-  'vanilla-js': 'JavaScript',
+  web: 'Aplicaciones web',
+  desktop: 'Escritorio y móvil',
+  'games-2d': 'Videojuegos',
+  blender: 'Diseño y 3D',
+  'vanilla-js': 'Práctica en JavaScript',
 };
 
 const SKILLS = [
@@ -215,6 +212,7 @@ function App() {
               <p>Mi recorrido incluye proyectos web, aplicaciones de escritorio y móviles, videojuegos y entornos 3D. Disfruto aprender herramientas nuevas, experimentar y encontrar soluciones prácticas a cada desafío.</p>
               <p>Me interesa seguir creciendo en desarrollo de software y participar en proyectos donde pueda aportar una mirada curiosa, comprometida y orientada al detalle.</p>
               <a className="inline-link" href={`mailto:${EMAIL}`}>Hablemos <ArrowUpRight size={16} /></a>
+              <a className="inline-link" href="./cv.pdf" download="CV-Solange-Blanc.pdf">Descargar CV <ArrowUpRight size={16} /></a>
             </div>
             </div>
           </div>

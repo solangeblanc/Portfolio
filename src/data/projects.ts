@@ -179,7 +179,7 @@ export const PROJECTS: Project[] = [
     id: 'turnos-estetica',
     title: 'Sistema de Turnos Estética',
     year: '2025',
-    category: 'desktop',
+    category: 'web',
     summary:
       'Trabajo práctico de cursada para gestionar turnos, categorías, servicios, modificaciones o bajas y estadísticas básicas. Stack: Python y CSV. Decisión técnica: exportación a CSV para revisar datos y resumir información operativa.',
     tags: ['Python', 'Desktop', 'CSV', 'Trabajo práctico'],
@@ -192,7 +192,7 @@ export const PROJECTS: Project[] = [
     id: 'App directorio-de-comercios',
     title: ' App Móvil Directorio de Comercios',
     year: '2026',
-    category: 'mobile',
+    category: 'desktop',
     summary:
       'Aplicación móvil para el Centro Comercial, Industrial y de Servicios de Concepción del Uruguay (Entre Ríos), desarrollada como frontend conectado a api-directorioComercios. Permite buscar comercios, filtrar por rubro y horario ("Abierto ahora"), ordenar por cercanía, explorar un mapa con Leaflet, ver promociones con código QR, gestionar favoritos y reseñas con cola offline (SQLite/kv-store) y operar un panel para comercios con escaneo QR y validación. Stack: Expo SDK 57, React Native, TypeScript, Expo Router, Axios y SQLite.',
     tags: MOBILE_APP_TAGS,
@@ -227,7 +227,7 @@ export const PROJECTS: Project[] = [
     id: 'app ciudad-turistica',
     title: 'App Móvil Ciudad Turística',
     year: '2026',
-    category: 'mobile',
+    category: 'desktop',
     summary:
       'Diseño y flujo de aplicación móvil enfocado en carga de datos, navegación entre pantallas y consulta de detalle. Stack: interfaz móvil (UI/UX). Decisión técnica: recorrido directo por pantallas para mantener claro el registro y la vista detallada.',
     tags: MOBILE_APP_TAGS,
@@ -250,7 +250,7 @@ export const PROJECTS: Project[] = [
     id: 'casa-futurista',
     title: 'Casa Futurista',
     year: '2026',
-    category: 'games-3d',
+    category: 'games-2d',
     featured: true,
     summary:
       'Desafío: lograr un recorrido 3D con identidad visual coherente y buena lectura del espacio. Stack: Unity y C#. Decisión técnica: ambientación, iluminación y scripts en C# para sostener la interacción.',
@@ -303,7 +303,7 @@ export const PROJECTS: Project[] = [
     id: 'modelado-fusion-360',
     title: 'Modelado 3D · Fusion 360',
     year: '2026',
-    category: 'fusion-360',
+    category: 'blender',
     summary: 'Piezas modeladas en Fusion 360 con enfoque geométrico y precisión dimensional, como un ajedrez y un minion.',
     tags: ['Fusion 360', 'Modelado 3D', 'CAD'],
     mediaType: 'image',

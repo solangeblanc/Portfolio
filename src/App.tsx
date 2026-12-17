@@ -17,7 +17,7 @@ const CATEGORY_LABELS: Record<ProjectCategory, string> = {
 };
 
 const SKILLS = [
-  { title: 'Desarrollo web', items: 'HTML · CSS · JavaScript · TypeScript · React · Tailwind CSS · Vite · Next.js · Node.js · Express · Laravel · PostgreSQL · REST API · Git y GitHub' },
+  { title: 'Desarrollo web', items: 'HTML · CSS · JavaScript · TypeScript · React · Tailwind CSS · Vite · Next.js · Node.js · Express · PHP · Laravel · PostgreSQL · REST API · Git y GitHub' },
   { title: 'Aplicaciones', items: 'Python · CustomTkinter · Supabase · SQLite' },
   { title: 'Experiencias interactivas', items: 'Unity · C# · Construct' },
   { title: 'Diseño y 3D', items: 'Blender · Fusion 360 · UI/UX' },

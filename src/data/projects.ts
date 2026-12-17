@@ -375,7 +375,7 @@ export const PROJECTS: Project[] = [
     tags: ['Vanilla JS', 'HTML5', 'CSS3', 'Interactivo'],
     mediaType: 'image',
     mediaSrc: './media/hornito.jpg',
-    demoUrl: 'https://solangeblanc.github.io/HornitoJs/',
+    demoUrl: 'https://solangeblanc.github.io/HornoJS/',
     ctaLabel: 'Probar app',
   },
 ];
